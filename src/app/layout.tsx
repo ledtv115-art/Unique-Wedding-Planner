@@ -19,7 +19,7 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title:
-    "Aurelia Vivah | Luxury Indian Wedding Planners & Bespoke Decor Atelier",
+    "Unique Wedding Planner | Luxury Indian Wedding Planners & Bespoke Decor Atelier",
   description:
     "India's premier luxury wedding planning & architectural decor house specializing in royal palace weddings, sculptural stage design, Bohemian crystal chandeliers, couture floral installations, and grand destination celebrations across Udaipur, Jaipur, Jodhpur, Goa & worldwide.",
   keywords: [
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     "Destination Weddings Jaipur Jodhpur Goa Kerala",
   ],
   openGraph: {
-    title: "Aurelia Vivah | Royal Indian Wedding Architecture & Celebrations",
+    title: "Unique Wedding Planner | Royal Indian Wedding Architecture & Celebrations",
     description:
       "Bespoke stage design, luxury crystal chandeliers, couture floral installations, and unforgettable royal Indian weddings.",
     type: "website",

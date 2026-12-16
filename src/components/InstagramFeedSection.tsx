@@ -19,7 +19,7 @@ export function InstagramFeedSection() {
               <h2 className="font-serif text-3xl sm:text-4xl font-medium text-espresso">
                 Follow{" "}
                 <span className="italic text-crimson font-normal">
-                  @aureliavivah
+                  @uniqueweddingplanner
                 </span>
               </h2>
             </div>

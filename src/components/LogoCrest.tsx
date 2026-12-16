@@ -37,28 +37,28 @@ export function LogoCrest({ tone = "light", compact = false }: LogoCrestProps) {
           strokeWidth="1.5"
           strokeLinecap="round"
         />
-        {/* Monogram A & V */}
+        {/* Monogram U & W */}
         <path
-          d="M25.5 41L32 23L38.5 41"
+          d="M24 25V34C24 38.4 27.6 41.5 32 41.5C36.4 41.5 40 38.4 40 34V25"
           stroke={tone === "light" ? "#FAF6EE" : "#1C1613"}
-          strokeWidth="1.5"
+          strokeWidth="1.6"
           strokeLinecap="round"
-          strokeLinejoin="round"
         />
         <path
-          d="M28 35H36"
+          d="M27.5 27L30 35L32 29.5L34 35L36.5 27"
           stroke="#C89D54"
           strokeWidth="1.3"
           strokeLinecap="round"
+          strokeLinejoin="round"
         />
         <circle cx="32" cy="10" r="1.6" fill="#C89D54" />
       </svg>
 
       <div className="flex flex-col leading-none">
         <span
-          className={`font-serif text-xl sm:text-2xl font-semibold tracking-[0.16em] uppercase ${textColor}`}
+          className={`font-serif text-lg sm:text-xl font-semibold tracking-[0.14em] uppercase ${textColor}`}
         >
-          Aurelia Vivah
+          Unique Wedding Planner
         </span>
         {!compact && (
           <span

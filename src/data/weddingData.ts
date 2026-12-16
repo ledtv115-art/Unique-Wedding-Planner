@@ -551,7 +551,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     weddingTitle: "3-Day Royal Palace Wedding",
     location: "Taj Lake Palace & City Palace, Udaipur",
     quote:
-      "When we walked into our Sangeet courtyard and saw the crystal chandeliers suspended above the sandstone arches, we were speechless. Aurelia Vivah didn't just plan our wedding—they turned our childhood fairytale into living architecture while keeping both families completely relaxed.",
+      "When we walked into our Sangeet courtyard and saw the crystal chandeliers suspended above the sandstone arches, we were speechless. Unique Wedding Planner didn't just plan our wedding—they turned our childhood fairytale into living architecture while keeping both families completely relaxed.",
     image: "/images/couple-royal-crimson.jpg",
   },
   {

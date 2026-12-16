@@ -69,7 +69,7 @@ export function EnquiryFormSection() {
 
   const buildWhatsAppLink = () => {
     const summary = [
-      "Namaste Aurelia Vivah! Here is our wedding enquiry:",
+      "Namaste Unique Wedding Planner! Here is our wedding enquiry:",
       form.fullName ? `Name: ${form.fullName}` : "",
       form.phone ? `Phone: ${form.phone}` : "",
       form.weddingDate ? `Wedding Date: ${form.weddingDate}` : "",
@@ -156,7 +156,7 @@ export function EnquiryFormSection() {
                 <div className="flex items-start gap-3">
                   <Mail className="w-4 h-4 text-gold mt-1 shrink-0" />
                   <div>
-                    <p className="font-medium">concierge@aureliavivah.com</p>
+                    <p className="font-medium">concierge@uniqueweddingplanner.in</p>
                     <p className="text-xs text-taupe">
                       Private appointments &amp; palace site visits
                     </p>

@@ -16,7 +16,7 @@ import {
 
 export function FooterSection() {
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-    "Namaste Aurelia Vivah! I would like to connect with your luxury wedding planning team."
+    "Namaste Unique Wedding Planner! I would like to connect with your luxury wedding planning team."
   )}`;
 
   return (
@@ -36,7 +36,7 @@ export function FooterSection() {
                   About Us
                 </h4>
                 <p className="text-xs sm:text-sm text-ivory/75 leading-relaxed">
-                  Aurelia Vivah is an established luxury Indian wedding planning
+                  Unique Wedding Planner is an established luxury Indian wedding planning
                   &amp; bespoke decor house renowned for monumental stage
                   design, Bohemian crystal chandeliers, couture floral
                   installations, and seamless multi-day palace celebrations.
@@ -209,7 +209,7 @@ export function FooterSection() {
                   </p>
                   <p className="flex items-center gap-2">
                     <Mail className="w-3.5 h-3.5 text-gold shrink-0" />
-                    <span>concierge@aureliavivah.com</span>
+                    <span>concierge@uniqueweddingplanner.in</span>
                   </p>
                   <p className="flex items-start gap-2">
                     <MapPin className="w-3.5 h-3.5 text-gold shrink-0 mt-0.5" />
@@ -235,7 +235,7 @@ export function FooterSection() {
 
           <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory/55">
             <p>
-              © {new Date().getFullYear()} Aurelia Vivah Luxury Weddings &amp;
+              © {new Date().getFullYear()} Unique Wedding Planner Luxury Weddings &amp;
               Decor Atelier. All rights reserved.
             </p>
             <p className="tracking-[0.16em] uppercase">
@@ -250,7 +250,7 @@ export function FooterSection() {
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Chat with Aurelia Vivah on WhatsApp"
+        aria-label="Chat with Unique Wedding Planner on WhatsApp"
         className="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-[#25D366] text-obsidian hover:bg-[#1ebe5d] shadow-2xl transition-transform hover:scale-105 text-xs font-semibold uppercase tracking-[0.14em]"
       >
         <MessageCircle className="w-4 h-4" />

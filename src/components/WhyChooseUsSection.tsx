@@ -38,7 +38,7 @@ export function WhyChooseUsSection() {
         <ScrollReveal>
           <div className="text-center max-w-3xl mx-auto mb-16">
             <p className="text-xs uppercase tracking-[0.3em] text-gold font-semibold mb-3">
-              The Aurelia Standard
+              The Unique Standard
             </p>
             <h2 className="font-serif text-3xl sm:text-5xl font-medium text-espresso leading-tight">
               Your Vision. Our Expertise.{" "}

@@ -28,7 +28,7 @@ export function Navbar() {
   }, []);
 
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-    "Namaste Aurelia Vivah, I would like to schedule a private consultation for our upcoming wedding celebration."
+    "Namaste Unique Wedding Planner, I would like to schedule a private consultation for our upcoming wedding celebration."
   )}`;
 
   return (
@@ -40,7 +40,7 @@ export function Navbar() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
-        <a href="#top" aria-label="Aurelia Vivah Home">
+        <a href="#top" aria-label="Unique Wedding Planner Home">
           <LogoCrest tone="light" />
         </a>
 
