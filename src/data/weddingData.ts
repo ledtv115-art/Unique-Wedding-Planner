@@ -98,7 +98,8 @@ export interface InstagramPost {
   image: string;
 }
 
-export const WHATSAPP_NUMBER = "919820011223";
+export const WHATSAPP_NUMBER = "919815499780";
+export const DISPLAY_PHONE = "09815499780";
 
 export const DECOR_PILLARS: DecorPillar[] = [
   {

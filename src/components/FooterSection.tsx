@@ -1,6 +1,6 @@
 import React from "react";
 import { LogoCrest } from "./LogoCrest";
-import { WHATSAPP_NUMBER } from "@/data/weddingData";
+import { WHATSAPP_NUMBER, DISPLAY_PHONE } from "@/data/weddingData";
 import {
   MessageCircle,
   Phone,
@@ -205,7 +205,12 @@ export function FooterSection() {
                 <div className="space-y-2 text-xs text-ivory/80">
                   <p className="flex items-center gap-2">
                     <Phone className="w-3.5 h-3.5 text-gold shrink-0" />
-                    <span>+91 98200 11223</span>
+                    <a
+                      href={`tel:${DISPLAY_PHONE}`}
+                      className="hover:text-gold transition-colors"
+                    >
+                      {DISPLAY_PHONE}
+                    </a>
                   </p>
                   <p className="flex items-center gap-2">
                     <Mail className="w-3.5 h-3.5 text-gold shrink-0" />

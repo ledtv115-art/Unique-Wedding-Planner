@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { ScrollReveal } from "./ScrollReveal";
-import { WHATSAPP_NUMBER } from "@/data/weddingData";
+import { WHATSAPP_NUMBER, DISPLAY_PHONE } from "@/data/weddingData";
 import {
   CheckCircle2,
   MessageCircle,
@@ -147,7 +147,12 @@ export function EnquiryFormSection() {
                 <div className="flex items-start gap-3">
                   <Phone className="w-4 h-4 text-gold mt-1 shrink-0" />
                   <div>
-                    <p className="font-medium">+91 98200 11223</p>
+                    <a
+                      href={`tel:${DISPLAY_PHONE}`}
+                      className="font-medium hover:text-gold transition-colors"
+                    >
+                      {DISPLAY_PHONE}
+                    </a>
                     <p className="text-xs text-taupe">
                       Mon – Sat, 10:00 AM – 7:30 PM IST
                     </p>
